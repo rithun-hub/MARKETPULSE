@@ -1,0 +1,15 @@
+streamlit>=1.40.0
+pandas>=2.2.0
+numpy>=2.0.0
+plotly>=5.24.0
+yfinance>=0.2.50
+scikit-learn>=1.5.0
+xgboost>=2.1.0
+statsmodels>=0.14.0
+openpyxl>=3.1.0
+reportlab>=4.2.0
+requests>=2.32.0
+python-dotenv>=1.0.1
+argon2-cffi>=23.1.0
+matplotlib>=3.9.0
+pytest>=8.3.0
